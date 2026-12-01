@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Tracker</title>
+<style>
+body{font-family:Arial;background:#f1f5f9;padding:30px}
+main{max-width:500px;margin:auto;background:white;padding:25px;border-radius:12px}
+input{padding:12px;width:100%;box-sizing:border-box;margin:8px 0}
+button{padding:11px;background:#0f766e;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#ccfbf1;margin:10px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Expense Tracker</h1>
+<input id="name" placeholder="Expense name">
+<input id="amount" type="number" min="0" step="0.01" placeholder="Amount">
+<button onclick="add()">Add Expense</button>
+<h2 id="total">Total: 0.00</h2>
+<ul id="items"></ul>
+</main>
+<script>
+let expenses=JSON.parse(localStorage.getItem("expenses")||"[]");
+function render(){
+items.innerHTML="";
+expenses.forEach((e,i)=>{
+let li=document.createElement("li");
+li.textContent=`${e.name}: ${e.amount.toFixed(2)} `;
+let btn=document.createElement("button");
+btn.textContent="Delete";
+btn.onclick=()=>{expenses.splice(i,1);save()};
+li.append(btn);items.append(li);
+});
+total.textContent="Total: "+expenses.reduce((s,e)=>s+e.amount,0).toFixed(2);
+}
+function save(){
+localStorage.setItem("expenses",JSON.stringify(expenses));render();
+}
+function add(){
+let n=name.value.trim(),a=Number(amount.value);
+if(!n||amount.value===""||!Number.isFinite(a)||a<=0)return;
+expenses.push({name:n,amount:a});
+name.value="";amount.value="";save();
+}
+render();
+</script>
+</main>
+</body>
+</html>
