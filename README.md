@@ -10,3 +10,5 @@ A simple tool for recording daily expenses.
 
 ## Purpose
 To help users manage daily spending.
+## Usage
+Record your expenses and review your spending information.
