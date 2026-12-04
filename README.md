@@ -12,3 +12,5 @@ A simple tool for recording daily expenses.
 To help users manage daily spending.
 ## Usage
 Record your expenses and review your spending information.
+## Example
+Record a $15 expense for transportation.
