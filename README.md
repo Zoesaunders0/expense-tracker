@@ -14,3 +14,5 @@ To help users manage daily spending.
 Record your expenses and review your spending information.
 ## Example
 Record a $15 expense for transportation.
+## Project Goals
+Simplify everyday expense management.
