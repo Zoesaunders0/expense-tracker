@@ -16,3 +16,6 @@ Record your expenses and review your spending information.
 Record a $15 expense for transportation.
 ## Project Goals
 Simplify everyday expense management.
+## Key Benefits
+- Clear expense records
+- Better spending awareness
