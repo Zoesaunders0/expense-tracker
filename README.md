@@ -19,3 +19,5 @@ Simplify everyday expense management.
 ## Key Benefits
 - Clear expense records
 - Better spending awareness
+## Future Improvements
+- Add monthly expense summaries.
