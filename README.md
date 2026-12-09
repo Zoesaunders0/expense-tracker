@@ -21,3 +21,5 @@ Simplify everyday expense management.
 - Better spending awareness
 ## Future Improvements
 - Add monthly expense summaries.
+## Usage Tips
+Record expenses immediately after spending.
