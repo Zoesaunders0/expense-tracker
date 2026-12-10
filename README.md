@@ -23,3 +23,5 @@ Simplify everyday expense management.
 - Add monthly expense summaries.
 ## Usage Tips
 Record expenses immediately after spending.
+## Testing Checklist
+- [ ] Verify the total amount of recorded expenses.
